@@ -1,0 +1,5 @@
+zone_type,day_limit,night_limit
+residential,55,45
+commercial,65,55
+industrial,75,65
+silence,50,45

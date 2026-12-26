@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islamabad Noise Atlas</title>
+<link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M3 15v6m7-12v18m7-24v30m7-20v10m7-16v22m7-15v8"/></svg>Islamabad Noise Atlas</div>
+<div class="tag">Simulated data</div>
+<div class="search"><span data-icon="search"></span><input id="find" type="search" placeholder="Search sampling sites" aria-label="Search sampling sites" autocomplete="off"><button id="near" title="Five closest sampling sites" data-icon="focus">Near me</button><div id="results" aria-live="polite"></div></div>
+<div id="periods" aria-label="Observation time"></div>
+<button id="auth" data-icon="lock">Admin</button>
+</header>
+<main>
+<nav id="rail" aria-label="Workspace"></nav>
+<aside id="sidebar">
+<div id="heading"><h1 id="title">Dashboard</h1><button id="close" title="Hide panel" aria-label="Hide panel" data-icon="left"></button></div>
+<div id="panel"></div>
+</aside>
+<article>
+<div id="map" aria-label="Interactive noise map of Islamabad"></div>
+<div class="tools">
+
+<div class="base"><button id="base" aria-expanded="false"></button><div id="choices" hidden></div></div>
+</div>
+<div class="mapbuttons"><button id="reset" data-icon="focus" title="Fit Islamabad" aria-label="Fit Islamabad"></button><button id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button><button id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button><button id="full" data-icon="full" aria-label="Full screen" title="Full screen"></button></div>
+<div id="status" hidden></div>
+<button id="clear" hidden>Clear analysis ×</button>
+<div id="mapNote" hidden></div><div id="legend"></div>
+</article></main>
+<footer><span id="project">WebGIS Application: Lab Final Project</span><span id="members">Group 18: Murtaza bin Abbas, Hafsa Amjad, Abdullah Shahid</span><span id="connection">Connecting…</span></footer>
+<dialog id="admin"><div class="modalTitle"><b>Atlas administration</b><button id="dismiss" aria-label="Close admin">×</button></div><div id="editor"></div><div id="feedback" role="status"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="leaflet.js"></script><script src="context.js"></script>
+<script src="icons.js"></script><script src="atlas.js"></script><script src="tools.js"></script><script src="editor.js"></script>
+</body></html>

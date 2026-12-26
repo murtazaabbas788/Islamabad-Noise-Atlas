@@ -1,0 +1,3283 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-18T12:08:06Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/3094969",
+      "properties": {
+        "@id": "relation/3094969",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "landuse": "military",
+        "name": "ملٹری ہسپتال",
+        "name:ar": "المستشفى العسكري",
+        "name:en": "Military Hospital",
+        "name:ur": "ملٹری ہسپتال",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.044168,
+          33.5956615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/22328601",
+      "properties": {
+        "@id": "way/22328601",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Ibn-e-Sina Road",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Pakistan Institute for Medical Sciences (PIMS)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0526383,
+          33.7022057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/22999246",
+      "properties": {
+        "@id": "way/22999246",
+        "addr:city": "اسلام آباد",
+        "addr:street": "حنا روڈ",
+        "amenity": "hospital",
+        "area": "yes",
+        "healthcare": "hospital",
+        "name": "نوری ہسپتال",
+        "name:ar": "مستشفى نوري",
+        "name:en": "Noori Hospital",
+        "name:ur": "نوری ہسپتال",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0535524,
+          33.6994213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23040333",
+      "properties": {
+        "@id": "way/23040333",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Pitras Bukhari Road",
+        "amenity": "hospital",
+        "email": "info@shifa.com.pk",
+        "name": "Shifa International Hospital",
+        "phone": "+92-51-846-3000",
+        "website": "https://www.shifa.com.pk/contact/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0667951,
+          33.6759211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23131106",
+      "properties": {
+        "@id": "way/23131106",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "is_in": "Rawalpindi, Islamabad",
+        "name": "Holy Family Hospital",
+        "wikidata": "Q30279984",
+        "wikipedia": "en:Holy Family Hospital, Rawalpindi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0569393,
+          33.6406495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23526696",
+      "properties": {
+        "@id": "way/23526696",
+        "amenity": "hospital",
+        "area": "yes",
+        "created_by": "Potlatch 0.8",
+        "name": "Al Ihsan Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0611868,
+          33.5989984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23615365",
+      "properties": {
+        "@id": "way/23615365",
+        "amenity": "hospital",
+        "area": "yes",
+        "healthcare": "hospital",
+        "name": "DHQ Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0529771,
+          33.6126522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23615388",
+      "properties": {
+        "@id": "way/23615388",
+        "addr:postcode": "23451",
+        "addr:street": "MH Entrance",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "cardiology",
+        "name": "AFIC (Armed Forces Institute of Cardiology)",
+        "opening_hours": "24/7",
+        "phone": "0302 5002553",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0448193,
+          33.5971466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23628336",
+      "properties": {
+        "@id": "way/23628336",
+        "addr:city": "راولپنڈی",
+        "addr:postcode": "46000",
+        "addr:street": "Mega Medical Complex, Saddar, Rawalpindi, Punjab 46000",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mega Medical Complex,",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.046901,
+          33.5970392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23635809",
+      "properties": {
+        "@id": "way/23635809",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 18",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CDA Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0799988,
+          33.7166307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/26270386",
+      "properties": {
+        "@id": "way/26270386",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "is_in": "Rawalpindi, Punjab, Pakistan",
+        "name": "Combined Military Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0499032,
+          33.5802205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/154535083",
+      "properties": {
+        "@id": "way/154535083",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Sadiqabad Road",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;emergency",
+        "internet_access": "yes",
+        "name": "Bilal Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0788869,
+          33.6338507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/209859224",
+      "properties": {
+        "@id": "way/209859224",
+        "amenity": "hospital",
+        "name": "Nust Medical Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9978725,
+          33.6441192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/229815093",
+      "properties": {
+        "@id": "way/229815093",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "cardiology",
+        "name": "Rawalpindi Institute of Cardiology",
+        "wikidata": "Q14956839",
+        "wikipedia": "en:Rawalpindi Institute of Cardiology",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0806386,
+          33.6155931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230098290",
+      "properties": {
+        "@id": "way/230098290",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "AFPGMI",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0460561,
+          33.581268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230209332",
+      "properties": {
+        "@id": "way/230209332",
+        "amenity": "hospital",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.033978,
+          33.6195331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230405376",
+      "properties": {
+        "@id": "way/230405376",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Attock Hospital (Ptv) Limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.080697,
+          33.5542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230792274",
+      "properties": {
+        "@id": "way/230792274",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Hassan Clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0290527,
+          33.6034495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230792287",
+      "properties": {
+        "@id": "way/230792287",
+        "addr:city": "New Awan Town",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Valley Clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0242747,
+          33.6040541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230792289",
+      "properties": {
+        "@id": "way/230792289",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Maryam Mamorial Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0245684,
+          33.603947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/231202008",
+      "properties": {
+        "@id": "way/231202008",
+        "addr:city": "New Awan Town",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Nusrat Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0246884,
+          33.603821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/231202009",
+      "properties": {
+        "@id": "way/231202009",
+        "addr:city": "New Awan Town",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Azmat Rashid",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0240254,
+          33.6040853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/231288591",
+      "properties": {
+        "@id": "way/231288591",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Grand Trunk Road",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Al Syed Hospital Kidney Center",
+        "opening_hours": "Mo-Sa 12:00-16:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0879948,
+          33.5592305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/231288593",
+      "properties": {
+        "@id": "way/231288593",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Basharat Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0893861,
+          33.5586435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/231296885",
+      "properties": {
+        "@id": "way/231296885",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Amjad Medical Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9958775,
+          33.6145797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/234457762",
+      "properties": {
+        "@id": "way/234457762",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0267121,
+          33.6155134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/235084098",
+      "properties": {
+        "@id": "way/235084098",
+        "addr:city": "اسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:fr": "Islamabad",
+        "addr:city:pa": "ਇਸਲਾਮਾਬਾਦ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:postcode": "45210",
+        "addr:street": "سروس روڈ",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;psychiatry;chiropractic;orthopaedics;emergency;gynaecology;radiology;surgery;oncology",
+        "name": "Quaid-e-Azam International Hospital",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9730323,
+          33.6250779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/236166896",
+      "properties": {
+        "@id": "way/236166896",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Hearts International",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0594517,
+          33.5895387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/237508439",
+      "properties": {
+        "@id": "way/237508439",
+        "amenity": "hospital",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0091465,
+          33.6099112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/240218764",
+      "properties": {
+        "@id": "node/240218764",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Kohistan Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ali Medical Centre",
+        "name:en": "Ali Medical Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0417644,
+          33.7104738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/253018400",
+      "properties": {
+        "@id": "node/253018400",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "is_in": "G-6, Islamabad",
+        "name": "Poly Clinic Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0828053,
+          33.7211006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/254608237",
+      "properties": {
+        "@id": "way/254608237",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "name": "Nafees Hospital ISRA University",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2053959,
+          33.6549682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/255764767",
+      "properties": {
+        "@id": "node/255764767",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "is_in": "Rawalpindi, Punjab, Pakistan",
+        "name": "CMH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0492626,
+          33.5816409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/255954369",
+      "properties": {
+        "@id": "node/255954369",
+        "amenity": "hospital",
+        "created_by": "Potlatch 0.8a",
+        "is_in": "Rawalpindi Cantt.",
+        "name": "Healthways"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.057514,
+          33.5952769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260274365",
+      "properties": {
+        "@id": "way/260274365",
+        "amenity": "hospital",
+        "building": "yes",
+        "check_date": "2025-11-19",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "NIH",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1386525,
+          33.6868972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263457301",
+      "properties": {
+        "@id": "way/263457301",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "FM Dental Clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0727365,
+          33.7252034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263829331",
+      "properties": {
+        "@id": "way/263829331",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Rawal Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1223103,
+          33.6324354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263922691",
+      "properties": {
+        "@id": "way/263922691",
+        "addr:city": "Alipur",
+        "addr:street": "Lehtrar Road",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Islamabad Medical Complex",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.170594,
+          33.6446906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263938546",
+      "properties": {
+        "@id": "way/263938546",
+        "amenity": "hospital",
+        "name": "TB Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0534519,
+          33.6261548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/268117265",
+      "properties": {
+        "@id": "way/268117265",
+        "amenity": "hospital",
+        "name": "Civil Hospital Taxila",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.817268,
+          33.7457612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/268121695",
+      "properties": {
+        "@id": "way/268121695",
+        "amenity": "hospital",
+        "name": "Christian Hospital Taxila",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8016189,
+          33.7448575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/297648462",
+      "properties": {
+        "@id": "node/297648462",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Service Road East G-7",
+        "amenity": "hospital",
+        "name": "Islamabad International َDental Hospital and College",
+        "name:ur": "اسلام آباد انٹرنیشنل ڈینٹل ہسپتال اور کالج"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0794388,
+          33.7054375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/312719028",
+      "properties": {
+        "@id": "node/312719028",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Rashid Minhas Boulevard",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "PAF Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0170436,
+          33.7156183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/391947342",
+      "properties": {
+        "@id": "way/391947342",
+        "addr:city": "اسلام آباد",
+        "addr:postcode": "44000",
+        "addr:street": "اسٹریٹ 8",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "ویل میڈ ہسپتال",
+        "name:en": "Well Med Hospital",
+        "name:ur": "ویل میڈ ہسپتال",
+        "operator": "ڈاکٹر شعیب حمید",
+        "operator:en": "Dr. Shoaib Hameed",
+        "operator:ur": "ڈاکٹر شعیب حمید",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9959488,
+          33.6640472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/432916133",
+      "properties": {
+        "@id": "way/432916133",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Social Security Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0017,
+          33.6208147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/441173217",
+      "properties": {
+        "@id": "way/441173217",
+        "amenity": "hospital",
+        "name": "Bagum Akhtar Rukhsana memorial Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1000538,
+          33.49219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/476484646",
+      "properties": {
+        "@id": "way/476484646",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Jhanda Chi Chi Road",
+        "amenity": "hospital",
+        "building": "hospital",
+        "name": "Jinnah Memorial Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0658643,
+          33.5924667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/498929197",
+      "properties": {
+        "@id": "way/498929197",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Isolation Hospital and Infectious Treatment Center (IHITC)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1497859,
+          33.6885808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/560495163",
+      "properties": {
+        "@id": "way/560495163",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Golra Hospital",
+        "name:ur": "گولڑہ ہسپتال",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.975568,
+          33.6896972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/686205092",
+      "properties": {
+        "@id": "way/686205092",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "amenity": "hospital",
+        "name": "Cantonment Board Gen Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0503198,
+          33.5986082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/833358961",
+      "properties": {
+        "@id": "way/833358961",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Leprosy Hospital Rawalpindi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0726405,
+          33.6185713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995895934",
+      "properties": {
+        "@id": "way/995895934",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Grand Trunk Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Al-Shifa Eye Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0919349,
+          33.5600107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/996254508",
+      "properties": {
+        "@id": "way/996254508",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "شفیع انٹرنیشنل ہسپتال",
+        "name:en": "Shaafi International Hospital",
+        "name:ur": "شفیع انٹرنیشنل ہسپتال",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1298696,
+          33.5661997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/998136388",
+      "properties": {
+        "@id": "way/998136388",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Fauji Foundation Hospital",
+        "name:en": "Fauji Foundation Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0954809,
+          33.5523248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1362714223",
+      "properties": {
+        "@id": "node/1362714223",
+        "amenity": "hospital",
+        "name": "Safari Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1063687,
+          33.5732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1472917062",
+      "properties": {
+        "@id": "way/1472917062",
+        "addr:city": "islamabad",
+        "addr:postcode": "45400",
+        "addr:street": "Phulgran Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Akbar Niazi Teaching Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2099061,
+          33.7558999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1476955088",
+      "properties": {
+        "@id": "way/1476955088",
+        "addr:city": "islamabad",
+        "addr:housenumber": "plaza no 31, sector D, DHA 2",
+        "addr:postcode": "45730",
+        "amenity": "hospital",
+        "contact:facebook": "https://www.facebook.com/vetnariapetshospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "pet_clinic;animal_hospital",
+        "mobile": "+923331112524",
+        "name": "Vetnaria Pets Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1559363,
+          33.5369427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1503459290",
+      "properties": {
+        "@id": "way/1503459290",
+        "amenity": "hospital",
+        "building:levels": "12",
+        "healthcare": "hospital",
+        "height": "48",
+        "name": "NovaCare Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2045222,
+          33.5262588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1531420543",
+      "properties": {
+        "@id": "way/1531420543",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "name": "Isolation Hospital and Infectious Treatment Center (IHITC)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1545888,
+          33.6857178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1593441650",
+      "properties": {
+        "@id": "way/1593441650",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology",
+        "levels": "8",
+        "name": "Medicsi Hospital",
+        "operator": "Medicsi Hospital",
+        "operator:type": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1242153,
+          33.5515356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1668718996",
+      "properties": {
+        "@id": "node/1668718996",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Shakeela Shabir Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1753981,
+          33.6454153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1668719004",
+      "properties": {
+        "@id": "node/1668719004",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:housenumber": "Madina Town",
+        "addr:postcode": "46000",
+        "addr:street": "Lehtrar Road Alipur",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Begam Jan Hospital",
+        "phone": "+923235380006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1744526,
+          33.6453694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1707177004",
+      "properties": {
+        "@id": "node/1707177004",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "International Islamic Medical Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0780754,
+          33.7070214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2147104935",
+      "properties": {
+        "@id": "node/2147104935",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Local path",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Bilquis Memorial Hospital",
+        "source": "Survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.030179,
+          33.6924791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2382402089",
+      "properties": {
+        "@id": "node/2382402089",
+        "amenity": "hospital",
+        "name": "Nawaz Memorial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0811759,
+          33.5635945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2441070147",
+      "properties": {
+        "@id": "node/2441070147",
+        "amenity": "hospital",
+        "name": "Chinese"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0090668,
+          33.6098102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2445280289",
+      "properties": {
+        "@id": "node/2445280289",
+        "amenity": "hospital",
+        "name": "Iqbal Clinic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0166268,
+          33.6066048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2446525132",
+      "properties": {
+        "@id": "node/2446525132",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "HIT Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82622,
+          33.7352271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2452453305",
+      "properties": {
+        "@id": "node/2452453305",
+        "amenity": "hospital",
+        "name": "nisar hospital",
+        "name:en": "nisar hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0188593,
+          33.6059169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2461171369",
+      "properties": {
+        "@id": "node/2461171369",
+        "amenity": "hospital",
+        "name": "Nghat Altrsound"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0168038,
+          33.6065199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2604141784",
+      "properties": {
+        "@id": "node/2604141784",
+        "addr:housename": "Farash Town, Islamabad",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Al Nafees Hospital & ISRA University"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2051385,
+          33.6550843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2606410068",
+      "properties": {
+        "@id": "node/2606410068",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:housenumber": "49A",
+        "addr:postcode": "44000",
+        "addr:street": "Iran Road",
+        "amenity": "hospital",
+        "email": "admin@brainsurgeryhospital.com",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;neurosurgery;gynaecology;orthopaedics",
+        "name": "Brain Surgery Hospital",
+        "website": "https://brainsurgeryhospital.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.077516,
+          33.6365733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2656259979",
+      "properties": {
+        "@id": "node/2656259979",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:housenumber": "H-11/4",
+        "addr:street": "Plot 94",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "NESCOM Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0174122,
+          33.6490366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2668896365",
+      "properties": {
+        "@id": "node/2668896365",
+        "amenity": "hospital",
+        "name": "Unanimous Hospital and Laboratory"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1283915,
+          33.5998733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2685020450",
+      "properties": {
+        "@id": "node/2685020450",
+        "amenity": "hospital",
+        "name": "Baba Yasin orthopedic",
+        "name:ur": "بابا یاسین"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.88801,
+          33.6410642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4082300074",
+      "properties": {
+        "@id": "node/4082300074",
+        "amenity": "hospital",
+        "name": "Anwar Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0375314,
+          33.6001519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4082300079",
+      "properties": {
+        "@id": "node/4082300079",
+        "amenity": "hospital",
+        "name": "Al Sadiq-Saad Shaheed Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0379027,
+          33.6000488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4146428757",
+      "properties": {
+        "@id": "node/4146428757",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:postcode": "44000",
+        "addr:street": "Latif Plaza near Taxi stand, Dhok Kala Khan",
+        "amenity": "hospital",
+        "emergency": "no",
+        "name": "Sohail Medical Clinic & Diagnostic Lab",
+        "operator": "Sohail Bacha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0894975,
+          33.650695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4252478793",
+      "properties": {
+        "@id": "node/4252478793",
+        "addr:postcode": "46000",
+        "addr:street": "PAF Base Nur Khan ",
+        "amenity": "hospital",
+        "name": "Patient Care Centre",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0855021,
+          33.6101818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4467122089",
+      "properties": {
+        "@id": "node/4467122089",
+        "amenity": "hospital",
+        "internet_access": "wlan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0488314,
+          33.6426353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4533827300",
+      "properties": {
+        "@id": "node/4533827300",
+        "addr:street": "1278 A. St 15. O 9 Sector. Police Foundation. Near Tehzeeb Bakers. Islamabad",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dua Family Hospital",
+        "name:en": "Dua Family Hospital",
+        "name:ur": "دعا فیملی ہسپتال",
+        "opening_hours": "Mo-Fr 17:00-21:00",
+        "phone": "03005818148"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1375352,
+          33.566509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4581586890",
+      "properties": {
+        "@id": "node/4581586890",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ali hospital",
+        "name:en": "Ali hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0580065,
+          33.6575297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4590878152",
+      "properties": {
+        "@id": "node/4590878152",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Farid Family Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0237556,
+          33.5980529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4603298715",
+      "properties": {
+        "@id": "node/4603298715",
+        "amenity": "hospital",
+        "name": "family hospital",
+        "name:en": "family hospital",
+        "phone": "03044684629"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9955142,
+          33.6146108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4666195507",
+      "properties": {
+        "@id": "node/4666195507",
+        "amenity": "hospital",
+        "name": "Emergency Holy Family Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0579331,
+          33.6415427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4692624592",
+      "properties": {
+        "@id": "node/4692624592",
+        "addr:housenumber": "291-B(1)",
+        "addr:postcode": "46000",
+        "amenity": "hospital",
+        "email": "abrarsurgery1@yahoo.com",
+        "name": "Abrar Surgery",
+        "name:en": "Abrar Surgery",
+        "phone": "051-5565813"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0317435,
+          33.6021195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4715980289",
+      "properties": {
+        "@id": "node/4715980289",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:housenumber": "H-11/1",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "PAEC General Hospital",
+        "opening_hours": "24/7",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0158687,
+          33.6522249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4720409791",
+      "properties": {
+        "@id": "node/4720409791",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "سینٹ جوزف ہاسپیس",
+        "name:de": "Hospiz Sankt Joseph",
+        "name:en": "St Joseph Hospice",
+        "name:es": "Hospicio San José",
+        "name:ur": "سینٹ جوزف ہاسپیس"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0265796,
+          33.6152537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4880197909",
+      "properties": {
+        "@id": "node/4880197909",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Shabir Sharif Road",
+        "amenity": "hospital",
+        "name": "Maryam Hospital and Diagnostic Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9981512,
+          33.6677207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4889677808",
+      "properties": {
+        "@id": "node/4889677808",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Service Road East G-10",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Al Ain International Specialist Eye Hospital",
+        "name:ur": "العین انٹرنیشنل سپیشلسٹ آئی ہسپتال",
+        "phone": "03005319353"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0208068,
+          33.6863031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4889677811",
+      "properties": {
+        "@id": "node/4889677811",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Service Road South G9",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "K R L General Hospital",
+        "opening_hours": "Mo-Sa 11:00-14:00",
+        "phone": "0519106270"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0318287,
+          33.6776437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899052823",
+      "properties": {
+        "@id": "node/4899052823",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 9",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "National Institute for Handicapped",
+        "name:ur": "نیشنل انسٹی ٹیوٹ فار ہینڈی کیپڈ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0412787,
+          33.6960409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899052824",
+      "properties": {
+        "@id": "node/4899052824",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 9",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "National Institute of Rehabilitation Medicine",
+        "name:ur": "نیشنل انسٹی ٹیوٹ آف ری ہیبلیٹیشن میڈیسن"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0419063,
+          33.6963265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899252258",
+      "properties": {
+        "@id": "node/4899252258",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "6th Road",
+        "amenity": "hospital",
+        "name": "Urgent Medical Diagnostics Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0782873,
+          33.6418166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899417042",
+      "properties": {
+        "@id": "node/4899417042",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Iran Road",
+        "amenity": "hospital",
+        "name": "Gulf Medical Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.076541,
+          33.6353124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899417047",
+      "properties": {
+        "@id": "node/4899417047",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Sadiqabad Road",
+        "amenity": "hospital",
+        "name": "Ahmad Medical Complex"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0769578,
+          33.6338782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4942271323",
+      "properties": {
+        "@id": "node/4942271323",
+        "amenity": "hospital",
+        "name": "Eidhi",
+        "name:en": "Eidhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0661308,
+          33.6354707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4943934765",
+      "properties": {
+        "@id": "node/4943934765",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Secretariat Road",
+        "amenity": "hospital",
+        "name": "Federal Government Dispensary(FGD)- P Block"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0937061,
+          33.7350867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4954380782",
+      "properties": {
+        "@id": "node/4954380782",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Jinnah Avenue",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Islamabad Private Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0882827,
+          33.7263874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4954775564",
+      "properties": {
+        "@id": "node/4954775564",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Service Road West F-6",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kulsum International Hospital",
+        "name:ur": "کلثوم انٹرنیشنل ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0727516,
+          33.7180912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4958569728",
+      "properties": {
+        "@id": "node/4958569728",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Sawan Road",
+        "amenity": "hospital",
+        "name": "Life Care international Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0153103,
+          33.676802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4961843228",
+      "properties": {
+        "@id": "node/4961843228",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 30",
+        "amenity": "hospital",
+        "name": "IHS - Hospital for Children"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0056544,
+          33.6862496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4963936784",
+      "properties": {
+        "@id": "node/4963936784",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Park Road",
+        "amenity": "hospital",
+        "name": "OGDCL Medical Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0375979,
+          33.7129575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4963977785",
+      "properties": {
+        "@id": "node/4963977785",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 63",
+        "amenity": "hospital",
+        "name": "Chohan Eye Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0503778,
+          33.7090707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4964168702",
+      "properties": {
+        "@id": "node/4964168702",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Lalak Jan Road",
+        "amenity": "hospital",
+        "name": "PNS Hafeez - Naval Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0343455,
+          33.7198918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4964226920",
+      "properties": {
+        "@id": "node/4964226920",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Jinnah Avenue",
+        "amenity": "hospital",
+        "name": "MEDICSi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0635591,
+          33.7144555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4966256881",
+      "properties": {
+        "@id": "node/4966256881",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "AKM Fazul Haq Road",
+        "amenity": "hospital",
+        "name": "Beewell Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0582647,
+          33.7100275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5007417222",
+      "properties": {
+        "@id": "node/5007417222",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0469363,
+          33.579864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5091739723",
+      "properties": {
+        "@id": "node/5091739723",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Amanat Eye hospital",
+        "name:en": "Amanat Eye hospital",
+        "name:ur": "امانت آئی ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.063908,
+          33.7221706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5152915622",
+      "properties": {
+        "@id": "node/5152915622",
+        "addr:housenumber": "Sector G-7/4",
+        "addr:street": "Street 40",
+        "amenity": "hospital",
+        "name": "Riphah International Dental Hospital University",
+        "opening_hours": "Mo-Sa 08:30-19:00; Su 00:00-24:00",
+        "phone": "0512891835"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9584212,
+          33.6524304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5165252847",
+      "properties": {
+        "@id": "node/5165252847",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Allama Iqbal Avenue",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Reliance Hospital",
+        "name:ur": "ریلائنس ہسپتال",
+        "operator": "Reliance Hospital",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1256281,
+          33.5503077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5251807396",
+      "properties": {
+        "@id": "node/5251807396",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Service Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "KKT Orthopedic Spine Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9726232,
+          33.6245387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5259747058",
+      "properties": {
+        "@id": "node/5259747058",
+        "addr:city": "Lahore",
+        "addr:street": "Railway Workshop Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Railway Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0340847,
+          33.6191432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5595279927",
+      "properties": {
+        "@id": "node/5595279927",
+        "amenity": "hospital",
+        "name": "Islamabad Diagnostics Center",
+        "name:ur": "اسلام آباد ڈائیگناسٹک سنٹر"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9971978,
+          33.6685704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5617897022",
+      "properties": {
+        "@id": "node/5617897022",
+        "amenity": "hospital",
+        "name": "OT Complex CMH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0467102,
+          33.5788323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6178526685",
+      "properties": {
+        "@id": "node/6178526685",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Abid Hospital",
+        "name:ur": "عابد ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0755159,
+          33.7191069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6186225788",
+      "properties": {
+        "@id": "node/6186225788",
+        "amenity": "hospital",
+        "name": "Clinics and Diagnostics Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9637335,
+          33.645756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6199004686",
+      "properties": {
+        "@id": "node/6199004686",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ali Hospital",
+        "phone": "0514444435"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0333924,
+          33.6794571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6208206588",
+      "properties": {
+        "@id": "node/6208206588",
+        "addr:city": "اسلام آباد",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Latif Health Centre",
+        "name:en": "Latif Health Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0156937,
+          33.6764623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6219159985",
+      "properties": {
+        "@id": "node/6219159985",
+        "amenity": "hospital",
+        "name": "Capital Institute of Health Sciences (CIHS)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0040255,
+          33.6731737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6265094288",
+      "properties": {
+        "@id": "node/6265094288",
+        "addr:city": "اسلام آباد",
+        "addr:street": "حنا روڈ",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "نوری ہسپتال اسلام آباد",
+        "name:en": "Noori Hospital Islamabad",
+        "name:ur": "نوری ہسپتال اسلام آباد"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.052962,
+          33.6990693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6432256681",
+      "properties": {
+        "@id": "node/6432256681",
+        "addr:city": "islamabad",
+        "addr:housenumber": "-",
+        "addr:street": "Street 110",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Clinic and Dignostic Centre",
+        "operator": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9638728,
+          33.6456706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6432414579",
+      "properties": {
+        "@id": "node/6432414579",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Anwer Capital Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9641192,
+          33.6452961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6521223343",
+      "properties": {
+        "@id": "node/6521223343",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:housenumber": "Block 1",
+        "addr:postcode": "44220",
+        "addr:street": "Street 22",
+        "alt_name": "Surgical Centre",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;gynaecology;orthopaedics;dermatology;surgery;clinic",
+        "name": "Surgical Centre Islamabad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0333152,
+          33.7149444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6658591445",
+      "properties": {
+        "@id": "node/6658591445",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Zayneb Hospital",
+        "name:ur": "زینب ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1553234,
+          33.5418933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6658591446",
+      "properties": {
+        "@id": "node/6658591446",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Aziz Hospital",
+        "name:ur": "عزیز ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1495837,
+          33.5414502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7015066185",
+      "properties": {
+        "@id": "node/7015066185",
+        "amenity": "hospital",
+        "name": "Officers Family Ward CMH Rawalpindi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0471312,
+          33.5777397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7230243994",
+      "properties": {
+        "@id": "node/7230243994",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:housenumber": "78A",
+        "addr:postcode": "44000",
+        "addr:street": "Iran Road",
+        "amenity": "hospital",
+        "email": "admin@twincitylab.com",
+        "healthcare": "hospital",
+        "healthcare:speciality": "diagnostic_radiology;haematology;blood_check;blood_bank;cardiology",
+        "name": "Twin City Diagnostics",
+        "website": "https://twincitylab.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0788445,
+          33.640755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7284590738",
+      "properties": {
+        "@id": "node/7284590738",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:housenumber": "4th Floor",
+        "addr:postcode": "46000",
+        "addr:street": "Mahfooz Road",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Rahmat Noor Clinic",
+        "operator": "Dr. Javaid Mehmood Malik",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0462166,
+          33.5983726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7417878942",
+      "properties": {
+        "@id": "node/7417878942",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:housenumber": "Nai abadi",
+        "addr:postcode": "46000",
+        "addr:street": "Alipur, Lethrar Road",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;surgery;gynaecology;ophthalmology;paediatrics",
+        "name": "HBS General Hospital",
+        "phone": "+92512621044"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1726511,
+          33.6448002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8266905517",
+      "properties": {
+        "@id": "node/8266905517",
+        "amenity": "hospital",
+        "name": "Asia kidney hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0875818,
+          33.5596878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8841662156",
+      "properties": {
+        "@id": "node/8841662156",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Max Health Hospital",
+        "name:ur": "میکس ہیلتھ ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0491988,
+          33.6976835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9501618144",
+      "properties": {
+        "@id": "node/9501618144",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "شفاء ہیلتھ کئیر ہسپتال",
+        "name:ur": "شفاء ہیلتھ کئیر ہسپتال",
+        "opening_hours": "08:00-21:30",
+        "phone": "+923023255553",
+        "website": "https://shifa-health-care-hospital.business.site/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.944307,
+          33.6917797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11068308487",
+      "properties": {
+        "@id": "node/11068308487",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "internal",
+        "name": "Testing Hospital Ismail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.056917,
+          33.7040908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11185339209",
+      "properties": {
+        "@id": "node/11185339209",
+        "addr:street": "13-A Kohistan Road, Kiran Plaza, F-8 Markaz, Islamabad",
+        "amenity": "hospital",
+        "name": "Islamabad Specialists Clinic F-8 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0417786,
+          33.711174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11217189672",
+      "properties": {
+        "@id": "node/11217189672",
+        "addr:street": "G-8 Markaz",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Advanced International Hospital G-8 Markaz",
+        "name:ur": "ایڈوانسڈ انٹرنیشنل ہسپتال"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0502887,
+          33.6963846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11268713199",
+      "properties": {
+        "@id": "node/11268713199",
+        "addr:street": "Main Margalla Road, E-9/1, Islamabad",
+        "amenity": "hospital",
+        "name": "PAF Hospital, Unit 2 Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0148593,
+          33.7075986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11655758860",
+      "properties": {
+        "@id": "node/11655758860",
+        "addr:city": "Islamabad",
+        "addr:housenumber": "Shaheen Chowk",
+        "addr:postcode": "44000",
+        "addr:street": "Bahria Expy",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dermatology;dermatovenereology",
+        "name": "AT Skin & Aesthetic Clinic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0916469,
+          33.5214526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11669193623",
+      "properties": {
+        "@id": "node/11669193623",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentistry;dental_oral_maxillo_facial_surgery;dentist",
+        "name": "Shifa College of Dentistry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0956311,
+          33.6500194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11835524869",
+      "properties": {
+        "@id": "node/11835524869",
+        "amenity": "hospital",
+        "name": "Hakim KAZMI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1470029,
+          33.578359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12056081581",
+      "properties": {
+        "@id": "node/12056081581",
+        "addr:city": "راولپنڈی",
+        "addr:postcode": "46000",
+        "addr:street": "Mega Medical Complex, Saddar, Rawalpindi,",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mega Medical Complex"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0468936,
+          33.5972995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12143774524",
+      "properties": {
+        "@id": "node/12143774524",
+        "addr:city": "Islamabad",
+        "addr:housenumber": "Ground Floor",
+        "addr:street": "Satti Arcade Lehtrar Road Khanna Pul",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "diabetology",
+        "name": "Alam Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1189166,
+          33.6300435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12215025180",
+      "properties": {
+        "@id": "node/12215025180",
+        "addr:city": "islamabad",
+        "addr:housenumber": "new gujjar khan medical store",
+        "addr:street": "Lehtrar Road",
+        "amenity": "hospital",
+        "email": "rahimhyder795@gmail.com",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentist;pharmacy",
+        "mobile": "+923421945217",
+        "name": "new gujjar khan medical store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1954238,
+          33.6520132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12229985624",
+      "properties": {
+        "@id": "node/12229985624",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "IIUI MEDICAL CENTRE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.021572,
+          33.6621889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12384969502",
+      "properties": {
+        "@id": "node/12384969502",
+        "amenity": "hospital",
+        "name": "Ghulam mehdi memorial hospital GMMH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8610327,
+          33.6643883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12754325901",
+      "properties": {
+        "@id": "node/12754325901",
+        "addr:street": "Service Road East",
+        "amenity": "hospital",
+        "name": "Elaaj International Hospital Islamabad",
+        "opening_hours": "24/7",
+        "phone": "(051) 2619276",
+        "website": "https://elaajinternationalhospital.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1149925,
+          33.630284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12754336401",
+      "properties": {
+        "@id": "node/12754336401",
+        "addr:street": "Service Road East",
+        "amenity": "hospital",
+        "name": "Health International Hospital",
+        "opening_hours": "24/7",
+        "phone": "(051) 2619271"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1130521,
+          33.6327853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12844548570",
+      "properties": {
+        "@id": "node/12844548570",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "noor generar hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0004123,
+          33.6689967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13233399419",
+      "properties": {
+        "@id": "node/13233399419",
+        "addr:city": "راولپنڈی",
+        "addr:housenumber": "118 block c civic center bahria town",
+        "addr:postcode": "46220",
+        "addr:street": "bahria town phase 4",
+        "amenity": "hospital",
+        "email": "standardcarehospitalsch@gmail.com",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;dentist;otolaryngology;radiology;physiotherapy;allergology",
+        "mobile": "051-2744321",
+        "name": "Standard Care Hospital",
+        "name:ur": "اسٹینڈرڈ کیئر ہسپتال",
+        "operator": "Standard Care Hospital",
+        "operator:type": "private",
+        "phone": "051-2744321"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1256581,
+          33.5504519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13240932685",
+      "properties": {
+        "@id": "node/13240932685",
+        "addr:street": "Peshawar Road",
+        "amenity": "hospital",
+        "description": "Islamabad Diagnostic Center",
+        "name": "IDC",
+        "opening_hours": "Mo-Sa 09:00-22:00",
+        "phone": "+923111000432",
+        "website": "https://idc.net.pk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.04565,
+          33.5979608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13426375201",
+      "properties": {
+        "@id": "node/13426375201",
+        "addr:street": "62",
+        "amenity": "hospital",
+        "internet_access": "wlan",
+        "name:en": "Hanif Medical Complex - Faisal Town, Islamabad",
+        "opening_hours": "24/7",
+        "phone": "+92 306 8487999",
+        "website": "https://hanifmedical.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8673256,
+          33.6080157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13426380801",
+      "properties": {
+        "@id": "node/13426380801",
+        "addr:street": "57",
+        "amenity": "hospital",
+        "internet_access": "wlan",
+        "name:en": "Hanif Medical Complex - Faisal Town, Islamabad",
+        "opening_hours": "24/7",
+        "phone": "+92 306 8487999",
+        "website": "https://hanifmedical.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8660711,
+          33.6094003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13539483302",
+      "properties": {
+        "@id": "node/13539483302",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0458943,
+          33.5798938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13539488601",
+      "properties": {
+        "@id": "node/13539488601",
+        "amenity": "hospital",
+        "name": "AFIP Lboratory CMH Rawalpindi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0459138,
+          33.5798719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13715619790",
+      "properties": {
+        "@id": "node/13715619790",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Bahria Town OPD Complex"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1085159,
+          33.5417626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14274808554",
+      "properties": {
+        "@id": "node/14274808554",
+        "addr:city": "Rawalpindi",
+        "addr:housenumber": "292",
+        "addr:postcode": "46000",
+        "addr:street": "Dr Qadeer Khan Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dental_oral_maxillo_facial_surgery",
+        "mobile": "0092 3130056477",
+        "name": "Toothwise by Dr Osama Razzaq"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1077051,
+          33.6236278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14481656488",
+      "properties": {
+        "@id": "node/14481656488",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Maryam Memorial Hospital",
+        "operator": "Maryam Memorial Hospital",
+        "operator:type": "private",
+        "phone": "+92-51-5733858-9",
+        "website": "https://maryammemorialhospital.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1240816,
+          33.5494511
+        ]
+      }
+    }
+  ]
+}

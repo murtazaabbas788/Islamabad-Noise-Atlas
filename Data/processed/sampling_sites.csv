@@ -1,0 +1,51 @@
+﻿site_id,location_name,area_type,latitude,longitude,source_layer,osm_id,coordinate_accuracy,data_type
+1,Main Road I-15,traffic,33.59772983823126,72.9427058881361,roads,way/1072164200,derived_from_osm_geometry,proposed_site
+2,2nd Avenue,traffic,33.5289866604733,73.19561981670057,roads,way/1524321899,derived_from_osm_geometry,proposed_site
+3,Margalla Expressway,traffic,33.707603541611356,72.94171743527882,roads,way/1146144980,derived_from_osm_geometry,proposed_site
+4,Kotli Sattian Road,traffic,33.66053562859615,73.35855231182688,roads,way/1043782253,derived_from_osm_geometry,proposed_site
+5,IJP Road,traffic,33.656455307526834,73.07267142870457,roads,way/23378734,derived_from_osm_geometry,proposed_site
+6,Khayaban-e-Iqbal,traffic,33.744038029491556,73.08745714903962,roads,way/5191346,derived_from_osm_geometry,proposed_site
+7,Khanna Road,traffic,33.63130429247282,73.12180056353877,roads,way/154645250,derived_from_osm_geometry,proposed_site
+8,Kurram Road,traffic,33.686994602736206,73.0299022683283,roads,way/20337686,derived_from_osm_geometry,proposed_site
+9,Park Road,traffic,33.687336321103366,73.13197196061387,roads,way/23083508,derived_from_osm_geometry,proposed_site
+10,Srinagar Highway,traffic,33.7753497122219,73.24734370557397,roads,way/302342794,derived_from_osm_geometry,proposed_site
+11,Simly Dam Road,traffic,33.7192924,73.23555715,roads,way/1266599777,derived_from_osm_geometry,proposed_site
+12,Grand Trunk Road,traffic,33.65040988039711,72.91027089861537,roads,way/1212879963,derived_from_osm_geometry,proposed_site
+13,Khalid Block Commercial,commercial,33.4996752,73.1134505603033,landuse,way/1495772401,derived_from_osm_geometry,proposed_site
+14,NUST Reception,commercial,33.64878665,72.99960032190614,landuse,way/209868342,derived_from_osm_geometry,proposed_site
+15,Weekly Market,commercial,33.74296685,73.18044012454266,landuse,way/492699255,derived_from_osm_geometry,proposed_site
+16,F-11 Markaz,commercial,33.684470149999996,72.98866185887982,landuse,way/11687152,derived_from_osm_geometry,proposed_site
+17,Mughal Market,commercial,33.6509822,72.95337113776178,landuse,way/1085050746,derived_from_osm_geometry,proposed_site
+18,Blue Area,commercial,33.7127616,73.06300106535814,landuse,way/11704235,derived_from_osm_geometry,proposed_site
+19,Downtown Giga,commercial,33.5251945,73.14907572295807,landuse,way/736286912,derived_from_osm_geometry,proposed_site
+20,Rawat Bazaar,commercial,33.495847600000005,73.19605255000411,landuse,way/678611825,derived_from_osm_geometry,proposed_site
+21,Commercial sampling site 9,commercial,33.660230299999995,72.85719998517612,landuse,way/1157424530,derived_from_osm_geometry,proposed_site
+22,Radio Pakistan,commercial,33.60935338778043,72.97469088138484,landuse,way/230405319,derived_from_osm_geometry,proposed_site
+23,Arsalan Town,residential,33.642314150000004,73.21565938165153,landuse,way/263791127,derived_from_osm_geometry,proposed_site
+24,Naval Anchorage,residential,33.58818635,73.19490394672982,landuse,way/895018178,derived_from_osm_geometry,proposed_site
+25,Eighteen Islamabad,residential,33.5939863,72.8994524528324,landuse,way/1134245679,derived_from_osm_geometry,proposed_site
+26,MPCHS Block-A,residential,33.69698287761242,72.8300799519513,landuse,way/820412514,derived_from_osm_geometry,proposed_site
+27,F17 T & T Society,residential,33.626978413819735,72.87756508140811,landuse,way/1300534964,derived_from_osm_geometry,proposed_site
+28,Residential sampling site 6,residential,33.53736915,73.25971110478481,landuse,way/1257304224,derived_from_osm_geometry,proposed_site
+29,HOSTEL CITY,residential,33.6631128,73.15600673982772,landuse,way/498929189,derived_from_osm_geometry,proposed_site
+30,Residential sampling site 8,residential,33.72194115,73.2988808519545,landuse,way/1257280583,derived_from_osm_geometry,proposed_site
+31,Sector A,residential,33.69193935,73.21709903758764,landuse,way/562193435,derived_from_osm_geometry,proposed_site
+32,I-10/1,residential,33.64246665,73.03726241257138,landuse,way/23277003,derived_from_osm_geometry,proposed_site
+33,Pakistan Institute of Engineering and Applied Sciences (PIEAS),educational,33.6533289,73.2676589,education,way/154903960,derived_from_osm_geometry,proposed_site
+34,Environmental Biology Lab,educational,33.7479261,73.13552,education,node/4839911323,derived_from_osm_geometry,proposed_site
+35,University of Lahore,educational,33.570551,73.235395,education,node/5314378132,derived_from_osm_geometry,proposed_site
+36,National Defence University,educational,33.7219358,73.0222902,education,way/210059239,derived_from_osm_geometry,proposed_site
+37,Siddeeq Public School (Madina Town),educational,33.5836161,73.1503625,education,way/1579449564,derived_from_osm_geometry,proposed_site
+38,FG Boys Model School,educational,33.7154584,73.0953929,education,way/23383944,derived_from_osm_geometry,proposed_site
+39,Saint Gabriel school,educational,33.6823441,73.0611584,education,node/4603322697,derived_from_osm_geometry,proposed_site
+40,Boys Middle School,educational,33.6467935,73.1842246,education,way/154644975,derived_from_osm_geometry,proposed_site
+41,Dr. Akbar Niazi Teaching Hospital,hospital,33.7558999,73.2099061,hospitals,way/1472917062,derived_from_osm_geometry,proposed_site
+42,IIUI MEDICAL CENTRE,hospital,33.6621889,73.021572,hospitals,node/12229985624,derived_from_osm_geometry,proposed_site
+43,noor generar hospital,hospital,33.6689967,73.0004123,hospitals,node/12844548570,derived_from_osm_geometry,proposed_site
+44,Isolation Hospital and Infectious Treatment Center (IHITC),hospital,33.6857178,73.1545888,hospitals,way/1531420543,derived_from_osm_geometry,proposed_site
+45,Ali Medical Centre,hospital,33.7104738,73.0417644,hospitals,node/240218764,derived_from_osm_geometry,proposed_site
+46,Lake View Park,park,33.716427249999995,73.12919811824135,landuse,way/264603396,derived_from_osm_geometry,proposed_site
+47,Sector G Park,park,33.525637849999995,73.23018398062194,landuse,way/1532683188,derived_from_osm_geometry,proposed_site
+48,DHA 3 Sector A Park,park,33.4993196,73.14547920866579,landuse,way/892388331,derived_from_osm_geometry,proposed_site
+49,Linear Park,park,33.52118915,73.12086999999998,landuse,way/775459803,derived_from_osm_geometry,proposed_site
+50,Triangular Park,park,33.6974855,73.25120966258325,landuse,way/1524913152,derived_from_osm_geometry,proposed_site
